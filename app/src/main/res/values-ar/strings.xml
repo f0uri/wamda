@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">ومضة</string>
+    <string name="state_off">غير متصل</string>
+    <string name="state_on">متصل</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_disconnect">قطع</string>
+    <string name="before">قبل</string>
+    <string name="after">بعد</string>
+    <string name="resolvers">الخوادم</string>
+    <string name="fastest">الأسرع</string>
+    <string name="site_start">بدء الموقع</string>
+    <string name="network">الشبكة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="tap_sound">صوت اللمس</string>
+    <string name="haptic">اهتزاز</string>
+    <string name="update_available">تحديث جديد</string>
+    <string name="download">تنزيل</string>
+    <string name="install">تثبيت</string>
+    <string name="up_to_date">لا يوجد تحديث</string>
+    <string name="notif_title">ومضة</string>
+    <string name="notif_text">الخادم %1$s</string>
+    <string name="notif_stop">قطع</string>
+    <string name="error_connect">تعذر الاتصال</string>
+    <string name="measuring">قياس…</string>
+    <string name="retry">إعادة القياس</string>
+    <string name="close">إغلاق</string>
+    <string name="boot_reconnect">الاتصال بعد إعادة التشغيل</string>
+    <string name="version">الإصدار %1$s</string>
+</resources>
