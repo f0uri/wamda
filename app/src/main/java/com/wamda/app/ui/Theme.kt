@@ -1,10 +1,12 @@
 package com.wamda.app.ui
 
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -48,7 +50,11 @@ private val lightScheme = lightColorScheme(
 fun WamdaTheme(dark: Boolean, content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = if (dark) darkScheme else lightScheme,
-        typography = Typography(defaultFontFamily = PlexAr),
-        content = content
-    )
+        typography = Typography()
+    ) {
+        CompositionLocalProvider(
+            LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = PlexAr),
+            content = content
+        )
+    }
 }
